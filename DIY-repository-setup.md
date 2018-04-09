@@ -10,3 +10,9 @@ First follow this [guide](https://github.com/martin-corevski/react-basics/wiki/D
 ```
 npm i -S redux react-redux
 ```
+
+- For the redux-advanced branch, you will need to install [redux-thunk](https://github.com/gaearon/redux-thunk)
+
+```
+npm i -S redux-thunk
+```
