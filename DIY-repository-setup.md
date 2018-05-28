@@ -16,3 +16,9 @@ npm i -S redux react-redux
 ```
 npm i -S redux-thunk
 ```
+
+- For my [react-redux-app](https://github.com/martin-corevski/react-redux-app) and [react-pwa](https://github.com/martin-corevski/react-pwa) I am using [redux-saga](https://github.com/redux-saga/redux-saga)
+
+```
+npm i -S redux-saga
+```
